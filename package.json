@@ -1,0 +1,26 @@
+{
+  "name": "sculpture-block-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify": "tsx scripts/verify-cut.ts",
+    "gen-test-model": "tsx scripts/gen-model.ts"
+  },
+  "dependencies": {
+    "earcut": "^2.2.4",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/earcut": "^2.1.4",
+    "@types/node": "^22.20.7",
+    "@types/three": "^0.180.0",
+    "playwright": "^1.49.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
